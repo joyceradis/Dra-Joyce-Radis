@@ -1,17 +1,15 @@
-# Dra. Joyce Radis
+# Dra. Joyce Radis · Site profissional
 
-Source repository for an earlier iteration of my professional website.
+**Versão anterior do site.** Este repositório preserva o código e as decisões de interface dessa etapa.
 
-My current public technical profile and project map are maintained at **[github.com/joyceradis](https://github.com/joyceradis)**.
+[Portfólio atual](https://github.com/joyceradis) · [English](https://github.com/joyceradis/joyceradis/blob/main/README.en.md) · [Contato](mailto:contato@drajoyceradis.com)
 
-Current projects include:
+## Projetos selecionados
 
-- [ZeraPS](https://github.com/joyceradis/ZeraPS) — emergency-care workflow and clinical documentation
-- [Kit do Perito](https://github.com/joyceradis/pericia-medica) — practical medico-legal tools
-- [VoeTupper](https://github.com/joyceradis/VoeTupper) — operational CRM and network management
-- [AuditorES](https://github.com/joyceradis/AuditorES) — healthcare audit and decision-support
-- [EcoMaster Pro](https://github.com/joyceradis/EcoMasterPro) — echocardiography learning and reference
-- [Joyce · Estudos](https://github.com/joyceradis/Estudos-Dra-Joyce-Radis) — residency-exam analytics and review
+- [MedPer](https://github.com/joyceradis/MedPer) · Organização de evidências e raciocínio pericial.
+- [Zera APS](https://github.com/joyceradis/Zera-APS) · Critérios e campos do e-SUS APS.
+- [MOOV](https://github.com/joyceradis/MOOV) · Gestão de ambulâncias em uma frota simulada.
+- [Endon](https://endon-preview.joyceradis.chatgpt.site/) · Biblioteca de endocrinologia e exemplo de revisão de registros.
 
 **Dra. Joyce Radis**  
 Physician · CRM-ES 21188 · Emergency & Acute Care · Court-Appointed Medical Expert
